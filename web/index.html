@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ToDo Auth</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    
+    <!-- Auth Section -->
+    <section id="auth" class="card auth-card">
+      <h2 id="auth-title">Login</h2>
+      <form id="auth-form">
+        <input id="email" type="email" placeholder="Email" required />
+        <input id="password" type="password" placeholder="Senha" required />
+        <button id="auth-submit" type="submit">Entrar</button>
+      </form>
+      <p id="auth-switch">
+        Não tem conta? <a href="#" id="to-register">Registrar</a>
+      </p>
+    </section>
+
+    <!-- App Section -->
+    <section id="app" class="hidden">
+      <header class="app-header">
+        <h1>Minhas Tarefas</h1>
+        <div class="controls">
+          <select id="filter">
+            <option value="all">Todas</option>
+            <option value="false">Incompletas</option>
+            <option value="true">Completas</option>
+          </select>
+          <button id="logout">Sair</button>
+        </div>
+      </header>
+
+      <!-- Task Form -->
+      <section class="card task-card">
+        <form id="task-form">
+          <input id="title" placeholder="Título" required />
+          <input id="description" placeholder="Descrição (opcional)" />
+          <button type="submit">Adicionar</button>
+        </form>
+      </section>
+
+      <!-- Task List -->
+      <section id="tasks" class="card task-list-card">
+        <ul id="tasks-list"></ul>
+      </section>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
